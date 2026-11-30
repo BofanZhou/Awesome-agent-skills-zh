@@ -387,7 +387,7 @@ Nature 级科研流水线：检索、精读、引用、制图、统计、投稿�
 
 面向小红书创作者的图文生成技能，附带可复制的中文指令。出图使用用户自己的红鸦 Key 和积分。
 
-- **[redya-xiaohongshu](https://github.com/xiaoxuux/redya-skills/tree/73a1529fd3cb9303195b7370d492dbf57a6b7604/skill/redya-xiaohongshu)** — 从主题、商品照片或参考笔记生成多页图文与实况图，支持批量生成。
+- **[redya-xiaohongshu](https://github.com/rnthking/redya-skills/tree/fff96048b478da60e7c2e7c68b8b6f4978935021/skill/redya-xiaohongshu)** — 从主题、商品照片或参考笔记生成多页图文与实况图，支持批量生成、手机扫码发布和 iPhone 实况图保存。
 
 [⬆ 返回目录](#toc)
 
