@@ -2,7 +2,7 @@
 
 > 精选可用的 **AI Agent Skills**，按**用途**划分大类，以来源仓库（簇）为单位整体归类。中文介绍、保留英文术语。
 
-![skills](https://img.shields.io/badge/skills-470-blue) ![repos](https://img.shields.io/badge/repos-27-green) ![stars](https://img.shields.io/badge/stars-914k-brightgreen) ![license](https://img.shields.io/badge/license-MIT-yellow) ![zh](https://img.shields.io/badge/lang-中文-orange)
+![skills](https://img.shields.io/badge/skills-475-blue) ![repos](https://img.shields.io/badge/repos-28-green) ![stars](https://img.shields.io/badge/stars-914k-brightgreen) ![license](https://img.shields.io/badge/license-MIT-yellow) ![zh](https://img.shields.io/badge/lang-中文-orange)
 ![skills](https://img.shields.io/badge/skills-468-blue) ![repos](https://img.shields.io/badge/repos-27-green) ![stars](https://img.shields.io/badge/stars-913k-brightgreen) ![license](https://img.shields.io/badge/license-MIT-yellow) ![zh](https://img.shields.io/badge/lang-中文-orange)
 
 ## 收录标准
@@ -24,8 +24,9 @@
 7. **[SEO 优化](#07-seo)**：claude-seo SEO 优化 · NotFair 营销技能
 8. **[个人 IP 打造](#08-ip)**：ip-strategist 个人 IP 策略师
 9. **[工程流程与元技能](#09-engineering)**：Matt Pocock 技能集 · qiushi-skill 求是工作法 · Agent QA 测试工作流
-10. **[相关说明](#10-notes)**：收录口径与更新说明
-11. **[相关项目](#11-related)**：同类合集仓库与技能市场
+10. **[医疗健康 · Healthcare](#healthcare)**：Health Vietnam 临床与营养技能集
+11. **[相关说明](#10-notes)**：收录口径与更新说明
+12. **[相关项目](#11-related)**：同类合集仓库与技能市场
 
 <a id="01-official"></a>
 ## 官方出品 · Official
@@ -804,10 +805,29 @@ HTML 幻灯片与演讲者备注，支持多 Agent 环境。
 
 [⬆ 返回目录](#toc)
 
+<a id="healthcare"></a>
+## 医疗健康 · Healthcare
+
+> 循证医学问答、化验指标解读、临床营养规划与多语言健康导航技能（仅供科普参考，非临床诊断）。
+
+### Health Vietnam 临床与营养技能集 ★1
+
+**来源仓库**：[healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) [⬆](#toc)
+
+提供 5 个开源 `SKILL.md` 临床与营养技能，配套免认证 Remote MCP 与 41 个免费本地健康计算器，支持 15 种语言（CC BY 4.0）。
+
+- **medical-qa-research** — 检索 8 种语言循证疾病与用药指南，标注红旗预警信号并附规范引用链接。
+- **lab-result-interpreter** — 解读 HbA1c、血脂、CKD-EPI 2021 eGFR 与 FIB-4 等化验指标，支持 SI 与常规单位换算。
+- **nutrition-and-diet-planner** — 计算 WHO 亚太标准 BMI/TDEE、GLP-1 蛋白质目标与每日宏量营养及膳食纤维分配。
+- **maternal-and-family-wellness** — 计算预产期与孕周里程碑，评估血压 MAP、90 分钟睡眠周期及 MET 运动心率区间。
+- **sea-multilingual-health-navigator** — 导航覆盖 28 个临床专科与 961 个 A–Z 主题的东南亚多语言健康目录。
+
+[⬆ 返回目录](#toc)
+
 <a id="10-notes"></a>
 ## 相关说明
 
-- 数据来自对 27 个 GitHub 仓库的整理，共 510 个技能；stars 为整理时点数值。
+- 数据来自对 28 个 GitHub 仓库的整理，共 515 个技能；stars 为整理时点数值。
 - 本库按「用途」划分大类（官方出品 / 科研学术 / 公众号创作 / 知识管理 / 前端设计 / 安全逆向 / SEO / 个人 IP / 工程流程），每个来源仓库整簇归类，不拆散。
 - 本库侧重「中文可读」：每条给出一句中文用途说明，英文原名保留便于检索上游。
 - 欢迎补充新仓库：按上述收录标准，在对应大类追加簇并附来源仓库链接，发 PR。参见 [CONTRIBUTING.md](./CONTRIBUTING.md) 与贡献模板 [TEMPLATE.md](./TEMPLATE.md)。
