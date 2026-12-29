@@ -2,8 +2,7 @@
 
 > 精选可用的 **AI Agent Skills**，按**用途**划分大类，以来源仓库（簇）为单位整体归类。中文介绍、保留英文术语。
 
-![skills](https://img.shields.io/badge/skills-470-blue) ![repos](https://img.shields.io/badge/repos-27-green) ![stars](https://img.shields.io/badge/stars-914k-brightgreen) ![license](https://img.shields.io/badge/license-MIT-yellow) ![zh](https://img.shields.io/badge/lang-中文-orange)
-![skills](https://img.shields.io/badge/skills-468-blue) ![repos](https://img.shields.io/badge/repos-27-green) ![stars](https://img.shields.io/badge/stars-913k-brightgreen) ![license](https://img.shields.io/badge/license-MIT-yellow) ![zh](https://img.shields.io/badge/lang-中文-orange)
+![skills](https://img.shields.io/badge/skills-521-blue) ![repos](https://img.shields.io/badge/repos-32-green) ![stars](https://img.shields.io/badge/stars-914k-brightgreen) ![license](https://img.shields.io/badge/license-MIT-yellow) ![zh](https://img.shields.io/badge/lang-中文-orange)
 
 ## 收录标准
 
@@ -17,13 +16,13 @@
 
 1. **[官方出品 · Official](#01-official)**：Anthropic 官方技能 · Codex 生态工具
 2. **[科研学术 · Research](#02-research)**：Nature 科研技能系列 · academic-research-skills 学术研究 · scientific-agent-skills 科学 Agent 技能库 · 数学建模竞赛工作流
-3. **[公众号 · 中文内容创作](#03-wechat)**：wechat-skills 公众号写作 · wewrite 公众号全流程 · wechat-article-skills 公众号 AI 运营 · Humanizer-zh 去除 AI 痕迹
+3. **[公众号 · 中文内容创作](#03-wechat)**：wechat-skills 公众号写作 · wewrite 公众号全流程 · wechat-article-skills 公众号 AI 运营 · Humanizer-zh 去除 AI 痕迹 · 红鸦图文创作
 4. **[知识管理与检索](#04-knowledge)**：Obsidian 知识管理 · claude-obsidian 知识工作流 · anysearch 实时检索 · Agent-Reach 互联网能力路由
-5. **[前端 · 设计与视觉](#05-frontend)**：garden-skills 设计创作集 · huashu-design 花叔设计 · taste-skill 品味设计 · ip-as-logo 个人 IP Logo · frontend-slides 网页演示 · guizang 横向翻页网页 PPT · html-slides 网页幻灯片
+5. **[前端 · 设计与视觉](#05-frontend)**：garden-skills 设计创作集 · huashu-design 花叔设计 · taste-skill 品味设计 · ip-as-logo 个人 IP Logo · frontend-slides 网页演示 · guizang 横向翻页网页 PPT · html-slides 网页幻灯片 · OrkasVideoStudio 视频制作 · Maestro 视频制作
 6. **[安全逆向 · Security](#06-security)**：reverse-skill 安全逆向
 7. **[SEO 优化](#07-seo)**：claude-seo SEO 优化 · NotFair 营销技能
 8. **[个人 IP 打造](#08-ip)**：ip-strategist 个人 IP 策略师
-9. **[工程流程与元技能](#09-engineering)**：Matt Pocock 技能集 · qiushi-skill 求是工作法 · Agent QA 测试工作流
+9. **[工程流程与元技能](#09-engineering)**：Matt Pocock 技能集 · qiushi-skill 求是工作法 · Agent QA 测试工作流 · YYLO v3 工作流技能
 10. **[相关说明](#10-notes)**：收录口径与更新说明
 11. **[相关项目](#11-related)**：同类合集仓库与技能市场
 
@@ -381,6 +380,14 @@ Nature 级科研流水线：检索、精读、引用、制图、统计、投稿�
 
 - **humanizer-zh** — 去除文本中的 AI 生成痕迹，使其更自然、更像人类书写；基于维基百科「AI 写作特征」指南，检测并修复夸张比喻、套路化过渡等模式。
 
+### redya-skills · 红鸦图文创作
+
+**来源仓库**：[rnthking/redya-skills](https://github.com/rnthking/redya-skills) [⬆](#toc)
+
+面向中文内容创作者，使用红鸦 API；需用户自己的 Key 和积分，素材须有使用权，发布由用户在目标平台确认。
+
+- **[redya-tuwen](https://github.com/rnthking/redya-skills/blob/main/skill/redya-tuwen/SKILL.md)** — 根据主题、商品或授权素材生成多页图文与 Live 实况图，并同步至发布编辑页。
+
 [⬆ 返回目录](#toc)
 
 <a id="04-knowledge"></a>
@@ -512,6 +519,22 @@ Taste-Skill：给 AI 好品味，反 AI 味的视觉设计精修。
 HTML 幻灯片与演讲者备注，支持多 Agent 环境。
 
 - **html-slides** — 用 Claude/Codex/Copilot 的前端技能构建漂亮的 HTML 幻灯片与演讲者备注，可用 HTMLSlides App 演示。
+
+### OrkasVideoStudio 视频制作
+
+**来源仓库**：[Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) [⬆](#toc)
+
+MIT 许可、本地优先的视频制作工具包；需 ovs CLI，部分素材生成服务可能需要 API Key 或费用。
+
+- **[video-studio](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/video-studio/SKILL.md)** — 组织视频脚本、分镜、素材、剪辑、质检与渲染流程。
+
+### Ace Data Cloud 设计与视频技能
+
+**来源仓库**：[AceDataCloud/Skills](https://github.com/AceDataCloud/Skills) [⬆](#toc)
+
+Skill 文件采用 Apache-2.0；视频制作调用 Ace Data Cloud API，需 API Token 并按用量计费。
+
+- **[maestro-video](https://github.com/AceDataCloud/Skills/blob/main/skills/maestro-video/SKILL.md)** — 根据文案和授权素材制作带配音、字幕和剪辑的完整视频。
 
 [⬆ 返回目录](#toc)
 
@@ -802,12 +825,23 @@ HTML 幻灯片与演讲者备注，支持多 Agent 环境。
 
 - **d1v** — 部署 AI 构建的 Web 项目，等待 Preview 验证完成，并在 Production 发布前要求交互式明确确认。
 
+### YYLO v3 工作流技能
+
+**来源仓库**：[yylo-dev/yylo-skills](https://github.com/yylo-dev/yylo-skills) [⬆](#toc)
+
+MIT 许可的工程工作流技能包，需安装配套原生 Rust 工具 yylo、yylo-ledger 和 yylo-flow。
+
+- **[yylo-v3-workflow](https://github.com/yylo-dev/yylo-skills/blob/main/skills/yylo-v3-workflow/SKILL.md)** — 管理工程规范、执行检查、会话同步与 Git 检查点。
+- **[yylo-ledger-v1](https://github.com/yylo-dev/yylo-skills/blob/main/skills/yylo-ledger-v1/SKILL.md)** — 管理任务、版本化产物与 Wiki，支持检索和来源记录。
+- **[yylo-flow](https://github.com/yylo-dev/yylo-skills/blob/main/skills/yylo-flow/SKILL.md)** — 管理并行任务工作树、合并流程及验证记录。
+- **[yylo-v2-to-v3-migration](https://github.com/yylo-dev/yylo-skills/blob/main/skills/yylo-v2-to-v3-migration/SKILL.md)** — 将旧版 YYLO 项目迁移至 v3 工具链，并保留旧任务记录。
+
 [⬆ 返回目录](#toc)
 
 <a id="10-notes"></a>
 ## 相关说明
 
-- 数据来自对 27 个 GitHub 仓库的整理，共 510 个技能；stars 为整理时点数值。
+- 本页列出 521 个技能条目，标注了 32 个来源仓库链接；stars 为整理时点数值。
 - 本库按「用途」划分大类（官方出品 / 科研学术 / 公众号创作 / 知识管理 / 前端设计 / 安全逆向 / SEO / 个人 IP / 工程流程），每个来源仓库整簇归类，不拆散。
 - 本库侧重「中文可读」：每条给出一句中文用途说明，英文原名保留便于检索上游。
 - 欢迎补充新仓库：按上述收录标准，在对应大类追加簇并附来源仓库链接，发 PR。参见 [CONTRIBUTING.md](./CONTRIBUTING.md) 与贡献模板 [TEMPLATE.md](./TEMPLATE.md)。
