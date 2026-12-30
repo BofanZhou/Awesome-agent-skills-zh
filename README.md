@@ -727,6 +727,18 @@ Skill 文件采用 Apache-2.0；视频制作调用 Ace Data Cloud API，需 API 
 
 [⬆ 返回目录](#toc)
 
+### leadsets-skills
+
+**来源仓库**：[leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills)
+
+面向 AI Agent 的免费开源（MIT）GTM 技能集：通过托管的 Leadsets MCP 服务器（`https://mcp.leadsets.ai`）构建 B2B 潜在客户名单、补全并验证联系人、调研目标客户并清理 CRM 记录，适用于 Claude、ChatGPT 和 Cursor。
+
+- **decision-makers-at-company** — 输入一个公司域名，返回最可能购买你产品的决策人排名列表，包含交易角色、匹配原因和邮箱状态。
+- **search-b2b-prospects** — 按目标客户画像搜索 B2B 人员和公司，生成潜在客户名单。
+- **account-research-brief** — 阅读公司网站，输出一页式客户调研简报：卖什么、卖给谁，以及可用的切入角度。
+
+[⬆ 返回目录](#toc)
+
 <a id="08-ip"></a>
 ## 个人 IP 打造
 
