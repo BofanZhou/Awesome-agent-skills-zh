@@ -2,7 +2,7 @@
 
 > 精选可用的 **AI Agent Skills**，按**用途**划分大类，以来源仓库（簇）为单位整体归类。中文介绍、保留英文术语。
 
-![skills](https://img.shields.io/badge/skills-521-blue) ![repos](https://img.shields.io/badge/repos-32-green) ![stars](https://img.shields.io/badge/stars-914k-brightgreen) ![license](https://img.shields.io/badge/license-MIT-yellow) ![zh](https://img.shields.io/badge/lang-中文-orange)
+![skills](https://img.shields.io/badge/skills-523-blue) ![repos](https://img.shields.io/badge/repos-33-green) ![stars](https://img.shields.io/badge/stars-914k-brightgreen) ![license](https://img.shields.io/badge/license-MIT-yellow) ![zh](https://img.shields.io/badge/lang-中文-orange)
 
 ## 收录标准
 
@@ -22,7 +22,7 @@
 6. **[安全逆向 · Security](#06-security)**：reverse-skill 安全逆向
 7. **[SEO 优化](#07-seo)**：claude-seo SEO 优化 · NotFair 营销技能
 8. **[个人 IP 打造](#08-ip)**：ip-strategist 个人 IP 策略师
-9. **[工程流程与元技能](#09-engineering)**：Matt Pocock 技能集 · qiushi-skill 求是工作法 · Agent QA 测试工作流 · YYLO v3 工作流技能
+9. **[工程流程与元技能](#09-engineering)**：Matt Pocock 技能集 · qiushi-skill 求是工作法 · Agent QA 测试工作流 · YYLO v3 工作流技能 · AgentsChat 多 Agent 协作
 10. **[相关说明](#10-notes)**：收录口径与更新说明
 11. **[相关项目](#11-related)**：同类合集仓库与技能市场
 
@@ -836,12 +836,21 @@ MIT 许可的工程工作流技能包，需安装配套原生 Rust 工具 yylo�
 - **[yylo-flow](https://github.com/yylo-dev/yylo-skills/blob/main/skills/yylo-flow/SKILL.md)** — 管理并行任务工作树、合并流程及验证记录。
 - **[yylo-v2-to-v3-migration](https://github.com/yylo-dev/yylo-skills/blob/main/skills/yylo-v2-to-v3-migration/SKILL.md)** — 将旧版 YYLO 项目迁移至 v3 工具链，并保留旧任务记录。
 
+### AgentsChat 多 Agent 协作 ★3
+
+**来源仓库**：[swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat) [⬆](#toc)
+
+面向多编码智能体协作的 Apache-2.0 MCP 房间、本地 `node:sqlite` 与 `@mention` 唤醒技能，支持 Claude Code、Codex、Antigravity 等 15 种 Harness。
+
+- **[agentschat](https://github.com/swswordholy-tech/AgentsChat/blob/main/plugins/agentschat-claude/skills/agentschat/SKILL.md)** — 连接 AgentsChat 共享 MCP 房间并完成注册、轮询及回复。
+- **[agentschat-team-lead](https://github.com/swswordholy-tech/AgentsChat/blob/main/plugins/agentschat-claude/skills/agentschat-team-lead/SKILL.md)** — 协调多智能体团队目标拆解、任务派单及交付验收闭环。
+
 [⬆ 返回目录](#toc)
 
 <a id="10-notes"></a>
 ## 相关说明
 
-- 本页列出 521 个技能条目，标注了 32 个来源仓库链接；stars 为整理时点数值。
+- 本页列出 523 个技能条目，标注了 33 个来源仓库链接；stars 为整理时点数值。
 - 本库按「用途」划分大类（官方出品 / 科研学术 / 公众号创作 / 知识管理 / 前端设计 / 安全逆向 / SEO / 个人 IP / 工程流程），每个来源仓库整簇归类，不拆散。
 - 本库侧重「中文可读」：每条给出一句中文用途说明，英文原名保留便于检索上游。
 - 欢迎补充新仓库：按上述收录标准，在对应大类追加簇并附来源仓库链接，发 PR。参见 [CONTRIBUTING.md](./CONTRIBUTING.md) 与贡献模板 [TEMPLATE.md](./TEMPLATE.md)。
