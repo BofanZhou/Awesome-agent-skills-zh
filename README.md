@@ -2,7 +2,7 @@
 
 > 精选可用的 **AI Agent Skills**，按**用途**划分大类，以来源仓库（簇）为单位整体归类。中文介绍、保留英文术语。
 
-![skills](https://img.shields.io/badge/skills-521-blue) ![repos](https://img.shields.io/badge/repos-32-green) ![stars](https://img.shields.io/badge/stars-914k-brightgreen) ![license](https://img.shields.io/badge/license-MIT-yellow) ![zh](https://img.shields.io/badge/lang-中文-orange)
+![skills](https://img.shields.io/badge/skills-522-blue) ![repos](https://img.shields.io/badge/repos-33-green) ![stars](https://img.shields.io/badge/stars-914k-brightgreen) ![license](https://img.shields.io/badge/license-MIT-yellow) ![zh](https://img.shields.io/badge/lang-中文-orange)
 
 ## 收录标准
 
@@ -18,7 +18,7 @@
 2. **[科研学术 · Research](#02-research)**：Nature 科研技能系列 · academic-research-skills 学术研究 · scientific-agent-skills 科学 Agent 技能库 · 数学建模竞赛工作流
 3. **[公众号 · 中文内容创作](#03-wechat)**：wechat-skills 公众号写作 · wewrite 公众号全流程 · wechat-article-skills 公众号 AI 运营 · Humanizer-zh 去除 AI 痕迹 · 红鸦图文创作
 4. **[知识管理与检索](#04-knowledge)**：Obsidian 知识管理 · claude-obsidian 知识工作流 · anysearch 实时检索 · Agent-Reach 互联网能力路由
-5. **[前端 · 设计与视觉](#05-frontend)**：garden-skills 设计创作集 · huashu-design 花叔设计 · taste-skill 品味设计 · ip-as-logo 个人 IP Logo · frontend-slides 网页演示 · guizang 横向翻页网页 PPT · html-slides 网页幻灯片 · OrkasVideoStudio 视频制作 · Maestro 视频制作
+5. **[前端 · 设计与视觉](#05-frontend)**：garden-skills 设计创作集 · huashu-design 花叔设计 · taste-skill 品味设计 · ip-as-logo 个人 IP Logo · frontend-slides 网页演示 · guizang 横向翻页网页 PPT · html-slides 网页幻灯片 · OrkasVideoStudio 视频制作 · Maestro 视频制作 · Kunavo 视频任务与用量
 6. **[安全逆向 · Security](#06-security)**：reverse-skill 安全逆向
 7. **[SEO 优化](#07-seo)**：claude-seo SEO 优化 · NotFair 营销技能
 8. **[个人 IP 打造](#08-ip)**：ip-strategist 个人 IP 策略师
@@ -535,6 +535,14 @@ MIT 许可、本地优先的视频制作工具包；需 ovs CLI，部分素材�
 Skill 文件采用 Apache-2.0；视频制作调用 Ace Data Cloud API，需 API Token 并按用量计费。
 
 - **[maestro-video](https://github.com/AceDataCloud/Skills/blob/main/skills/maestro-video/SKILL.md)** — 根据文案和授权素材制作带配音、字幕和剪辑的完整视频。
+
+### Kunavo 视频任务与用量
+
+**来源仓库**：[cooldk/kunavo-claude-plugin](https://github.com/cooldk/kunavo-claude-plugin) [⬆](#toc)
+
+Claude Code 技能采用 MIT 许可，通过 MCP 或 curl 访问 Kunavo API，需自备密钥，生成按量扣除预付余额。
+
+- **[kunavo](https://github.com/cooldk/kunavo-claude-plugin/blob/main/skills/kunavo/SKILL.md)** — 查询视频模型的分档价格，按任务 ID 跟进生成进度，并核对当前密钥的用量。
 
 [⬆ 返回目录](#toc)
 
